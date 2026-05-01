@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management System</title>
+    <link rel="stylesheet" href="image/style.css">
+   
+</head>
+
+<body>
+    <div class="container">
+        <h1>Attendance Management System</h1>
+
+        <div id="add-student">
+            <h2>Add Student</h2>
+            <input type="text" id="student-name" placeholder="Enter student name" required>
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <div id="add-subject">
+            <h2>Add Subject</h2>
+            <input type="text" id="subject-name" placeholder="Enter subject name" required>
+            <button onclick="addSubject()">Add Subject</button>
+        </div>
+
+        <div id="add-timetable">
+            <h2>Set Timetable</h2>
+            <input type="text" id="timetable-name" placeholder="Enter timetable name (e.g., Monday)" required>
+            <button onclick="setTimetable()">Set Timetable</button>
+        </div>
+
+        <div id="attendance">
+            <h2>Mark Attendance</h2>
+            <select id="select-timetable">
+                <option value="">Select Timetable</option>
+            </select>
+            <select id="select-subject">
+                <option value="">Select Subject</option>
+            </select>
+            <div id="student-list"></div>
+            <button onclick="markAttendance()">Mark Attendance</button>
+        </div>
+
+        <div id="attendance-records">
+            <h2>Attendance Records</h2>
+            <ul id="records-list">
+
+            </ul>
+        </div>
+    </div>
+
+   <script src="image/script.js"></script>
+</body>
+
+</html>
